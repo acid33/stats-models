@@ -43,7 +43,7 @@ def main():
     X = [1., 2., 3., 4., 5.]
     y = [2.1, 3.9, 6.2, 8., 10.1]
 
-    model = RLS.build_model(delta=1000, lambda_c=0.6666)
+    model = RLS.build_model(delta=1000, lambda_c=1)
     for X, y in zip(X, y):
         model = model.fit(X, y)
 
